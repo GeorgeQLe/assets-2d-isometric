@@ -1,0 +1,8 @@
+{
+  "name": "assets-2d-isometric",
+  "description": "2D isometric game assets (tiles, buildings, props, characters)",
+  "version": "0.1.0",
+  "category": "2d",
+  "theme": "isometric",
+  "assets": []
+}
